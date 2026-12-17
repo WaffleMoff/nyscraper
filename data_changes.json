@@ -1,29 +1,5 @@
 [
   {
-    "timestamp": "2026-12-10T21:00:58.291850",
-    "comparison": {
-      "is_new_data": false,
-      "total_records": 2154,
-      "date_range": "2022-01-09 00:00:00 to 2026-12-06 00:00:00",
-      "brands": 9,
-      "changes": [
-        {
-          "type": "record_count",
-          "description": "Total records changed from 1897 to 2154",
-          "previous": 1897,
-          "current": 2154
-        },
-        {
-          "type": "new_brands",
-          "description": "New brands detected: Caesars Sport Book",
-          "brands": [
-            "Caesars Sport Book"
-          ]
-        }
-      ]
-    }
-  },
-  {
     "timestamp": "2026-12-10T21:20:50.686946",
     "comparison": {
       "is_new_data": false,
@@ -1012,6 +988,16 @@
   },
   {
     "timestamp": "2026-12-12T13:52:16.148056",
+    "comparison": {
+      "is_new_data": false,
+      "total_records": 2166,
+      "date_range": "2022-01-09 00:00:00 to 2026-12-06 00:00:00",
+      "brands": 9,
+      "changes": []
+    }
+  },
+  {
+    "timestamp": "2026-12-17T05:01:00.795418",
     "comparison": {
       "is_new_data": false,
       "total_records": 2166,
