@@ -1,15 +1,5 @@
 [
   {
-    "timestamp": "2026-12-17T13:20:49.321793",
-    "comparison": {
-      "is_new_data": false,
-      "total_records": 2166,
-      "date_range": "2022-01-09 00:00:00 to 2026-12-06 00:00:00",
-      "brands": 9,
-      "changes": []
-    }
-  },
-  {
     "timestamp": "2026-12-17T13:40:59.075531",
     "comparison": {
       "is_new_data": false,
@@ -1113,6 +1103,31 @@
       "date_range": "2022-01-09 00:00:00 to 2026-12-13 00:00:00",
       "brands": 9,
       "changes": []
+    }
+  },
+  {
+    "timestamp": "2026-12-18T21:20:50.110045",
+    "comparison": {
+      "is_new_data": false,
+      "total_records": 2174,
+      "date_range": "2022-01-09 00:00:00 to 2026-12-13 00:00:00",
+      "brands": 9,
+      "changes": [
+        {
+          "type": "record_count",
+          "description": "Total records changed from 2186 to 2174",
+          "previous": 2186,
+          "current": 2174
+        },
+        {
+          "type": "significant_ggr_change",
+          "description": "The Score: GGR changed by -99.0% ($38,868,206 \u2192 $382,320)",
+          "brand": "The Score",
+          "change_percent": -99.0163682882611,
+          "previous_ggr": 38868206.0,
+          "current_ggr": 382320.0
+        }
+      ]
     }
   }
 ]
