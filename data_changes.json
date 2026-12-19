@@ -1,66 +1,5 @@
 [
   {
-    "timestamp": "2026-12-17T19:40:47.579323",
-    "comparison": {
-      "is_new_data": false,
-      "total_records": 2186,
-      "date_range": "2022-01-09 00:00:00 to 2026-12-13 00:00:00",
-      "brands": 9,
-      "changes": [
-        {
-          "type": "record_count",
-          "description": "Total records changed from 2170 to 2186",
-          "previous": 2170,
-          "current": 2186
-        },
-        {
-          "type": "new_weekly_data",
-          "description": "FanDuel: New weekly data available",
-          "brand": "FanDuel",
-          "new_date": "2026-12-13 00:00:00",
-          "previous_date": "2026-12-06 00:00:00"
-        },
-        {
-          "type": "new_weekly_data",
-          "description": "Fanatics: New weekly data available",
-          "brand": "Fanatics",
-          "new_date": "2026-12-13 00:00:00",
-          "previous_date": "2026-12-06 00:00:00"
-        },
-        {
-          "type": "new_weekly_data",
-          "description": "Rush Street Interactive: New weekly data available",
-          "brand": "Rush Street Interactive",
-          "new_date": "2026-12-13 00:00:00",
-          "previous_date": "2026-12-06 00:00:00"
-        },
-        {
-          "type": "significant_ggr_change",
-          "description": "Rush Street Interactive: GGR changed by -69.5% ($1,454,060 \u2192 $443,334)",
-          "brand": "Rush Street Interactive",
-          "change_percent": -69.51061166664374,
-          "previous_ggr": 1454060.0,
-          "current_ggr": 443334.0
-        },
-        {
-          "type": "new_weekly_data",
-          "description": "The Score: New weekly data available",
-          "brand": "The Score",
-          "new_date": "2026-12-13 00:00:00",
-          "previous_date": "2026-12-06 00:00:00"
-        },
-        {
-          "type": "significant_ggr_change",
-          "description": "The Score: GGR changed by 12406.3% ($310,789 \u2192 $38,868,206)",
-          "brand": "The Score",
-          "change_percent": 12406.300416037891,
-          "previous_ggr": 310789.0,
-          "current_ggr": 38868206.0
-        }
-      ]
-    }
-  },
-  {
     "timestamp": "2026-12-17T20:01:04.906149",
     "comparison": {
       "is_new_data": false,
@@ -1057,6 +996,16 @@
   },
   {
     "timestamp": "2026-12-19T03:20:51.313323",
+    "comparison": {
+      "is_new_data": false,
+      "total_records": 2174,
+      "date_range": "2022-01-09 00:00:00 to 2026-12-13 00:00:00",
+      "brands": 9,
+      "changes": []
+    }
+  },
+  {
+    "timestamp": "2026-12-19T03:40:53.869757",
     "comparison": {
       "is_new_data": false,
       "total_records": 2174,
